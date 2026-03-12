@@ -1,15 +1,13 @@
 students = ["Cecilia","Brenda","Sambulo","Mehluli","Musa","Thembe","Fadzai","Thabo","Lungile","Pelagia","Bandile","Aunty"]
 Name = input("what is  your name?\n")
 if Name in students:
-   print ("you are number"+ str(students.index(Name)) + "on the list")
+   print ("you are number "+ str(students.index(Name)+1) + " on the list")
 else:
    print ("none of the above")
-
-students[3] = "Bandile"
+   
+   students = ["Cecilia","Brenda","Sambulo","Mehluli","Musa","Thembe","Fadzai","Thabo","Lungile","Pelagia","Bandile","Aunty"]
+print(students)
+students[3] = "Nigel"
 print(students)
 
-students = ["Cecilia","Brenda","Sambulo","Mehluli","Musa","Thembe","Fadzai","Thabo","Lungile","Pelagia","Bandile","Aunty"]
-print("Original list:",students)
 
-students[1]= "Brenda"
-print("After change:",students)
